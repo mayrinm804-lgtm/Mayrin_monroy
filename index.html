@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estafiate - Planta Medicinal</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5e8;
+    color: #34452d;
+}
+
+header {
+    background: #294d2c;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+header h1 {
+    font-size: 48px;
+    letter-spacing: 5px;
+}
+
+header p {
+    font-size: 19px;
+    margin-top: 10px;
+}
+
+nav {
+    background: #557b45;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e4e9a9;
+}
+
+.contenedor {
+    max-width: 1050px;
+    margin: auto;
+    padding: 25px;
+}
+
+.portada {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.portada img {
+    width: 100%;
+    max-width: 450px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 7px solid white;
+    box-shadow: 0 4px 12px #aaa;
+}
+
+.presentacion {
+    flex: 1;
+    min-width: 250px;
+}
+
+.presentacion h2 {
+    font-size: 30px;
+    color: #416b37;
+    margin-bottom: 15px;
+}
+
+.seccion {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 18px;
+    box-shadow: 0 3px 10px #d5ddc9;
+}
+
+h2 {
+    color: #416b37;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #b4c995;
+    padding-bottom: 8px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta {
+    background: #edf3e5;
+    padding: 22px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.tarjeta h3 {
+    color: #416b37;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.destacado {
+    background: #dce9c8;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+footer {
+    background: #294d2c;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 35px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .portada img {
+        height: 300px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ESTAFIATE</h1>
+    <p>Artemisia ludoviciana</p>
+    <p>Una planta medicinal llena de historia y tradición 🌿</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#informacion">Información</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#usos">Usos</a>
+    <a href="#importancia">Importancia</a>
+</nav>
+
+<div class="contenedor">
+
+    <section class="portada" id="inicio">
+
+        <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia_ludoviciana_%284022881472%29.jpg"
+        alt="Planta de estafiate en su ambiente natural">
+
+        <div class="presentacion">
+            <h2>¿Qué es el estafiate?</h2>
+            <p>
+            El estafiate es una planta medicinal utilizada
+            tradicionalmente en México. Se caracteriza por
+            sus hojas alargadas de color verde grisáceo,
+            sus tallos delgados y su aroma particular.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="seccion" id="informacion">
+        <h2>Nombre científico</h2>
+        <p><i>Artemisia ludoviciana</i></p>
+        <p>Familia: Asteraceae.</p>
+
+        <div class="destacado">
+            <h3>Origen y tradición</h3>
+            <p>
+            Es una planta que forma parte de los conocimientos
+            tradicionales de diferentes comunidades mexicanas.
+            Su uso se ha transmitido de generación en generación.
+            </p>
+        </div>
+    </section>
+
+    <section class="seccion" id="caracteristicas">
+        <h2>Características principales</h2>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <h3>🌿 Hojas</h3>
+                <p>
+                Son alargadas, estrechas y pueden presentar
+                divisiones. Tienen tonalidades verdes y
+                blanquecinas.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🌱 Tallo</h3>
+                <p>
+                Sus tallos son delgados, erguidos y presentan
+                ramificaciones.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🌼 Flores</h3>
+                <p>
+                Son pequeñas, de tonalidades amarillentas
+                y se agrupan en pequeñas cabezuelas.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="seccion" id="usos">
+        <h2>Usos tradicionales</h2>
+
+        <p>
+        En la medicina tradicional mexicana, el estafiate
+        se ha utilizado principalmente para preparar
+        infusiones relacionadas con molestias digestivas.
+        </p>
+
+        <div class="destacado">
+            <h3>Preparaciones tradicionales</h3>
+            <p>
+            Una de las formas tradicionales de aprovechamiento
+            de esta planta es mediante infusiones de sus hojas.
+            Su uso medicinal requiere precaución, ya que
+            natural no significa que sea completamente seguro.
+            </p>
+        </div>
+    </section>
+
+    <section class="seccion" id="importancia">
+        <h2>Importancia cultural</h2>
+
+        <p>
+        El estafiate representa una parte importante de los
+        conocimientos tradicionales de las comunidades
+        mexicanas. Su uso se ha transmitido de generación
+        en generación.
+        </p>
+
+        <p>
+        Conocer y preservar estas plantas ayuda a valorar
+        nuestras raíces, nuestra naturaleza y las tradiciones
+        de nuestros antepasados.
+        </p>
+    </section>
+
+    <section class="seccion">
+        <h2>Conclusión</h2>
+
+        <p>
+        El estafiate es una planta que forma parte de nuestra
+        riqueza natural y cultural. Es importante conocer
+        sus características y conservar los conocimientos
+        que nuestros antepasados nos han transmitido.
+        </p>
+
+        <p>
+        Debemos evitar que las plantas medicinales y sus
+        tradiciones sean olvidadas por las nuevas generaciones.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <h2 style="color:white; border:none;">
+        🌿 Conservemos nuestras plantas medicinales 🌿
+    </h2>
+    <p>Estafiate - Artemisia ludoviciana</p>
+    <p>Proyecto de investigación sobre plantas medicinales</p>
+    <p>Fotografía: Wikimedia Commons, Matt Lavin.</p>
+</footer>
+
+</body>
+</html>
